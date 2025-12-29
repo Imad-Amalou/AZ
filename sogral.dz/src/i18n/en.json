@@ -1,0 +1,130 @@
+{
+  "travaux": {
+    "title": "SOGRALE Presentation",
+    "description": "SOGRALE (Company for the Management and Implementation of Transport Lines) is an Algerian company specialized in the management, operation and development of urban and interurban transport networks.\n\nThanks to a qualified team and modern solutions, the company works to facilitate mobility, optimize routes and ensure an accessible transport experience for everyone.",
+    "more": "See more"
+  },
+  "menu": {
+    "home": "Home",
+    "agences": {
+    "title": "About Sogral",
+    "map": "Sogral Agencies",
+    "actu": "News",
+    "ASD": "Feedback, Complaint, Survey",
+    "Services" : "Services",
+    "mahatati" : "Mahatati"
+  },
+    "locaux": "Commercial premises",
+    "locaux.consultation": "Consultation by agencies",
+    "locaux.demande": "Rental request (direct agreement)",
+    "voyageur": "Traveler Space",
+    "transporteur": "Transporter Space",
+    "contact": "Help & Contact"
+  },
+  "hero": {
+    "alt": "Home image",
+    "title": "Search your route",
+    "description": "Enter your starting point and destination to find the best route:",
+    "start": "Starting point",
+    "end": "Destination",
+    "transport": "Transport type",
+    "bus": "Bus",
+    "train": "Train",
+    "taxi": "Taxi",
+    "search": "Search"
+  },
+  "footer": {
+    "about": {
+      "title": "About Sogral",
+      "description": "Discover our transport services and offers to make your trips in Algeria easier."
+    },
+    "services": {
+      "title": "Our Services",
+      "list": ["Online Booking", "View Routes", "Secure Payment", "Customer Service"]
+    },
+    "support": {
+      "title": "Support",
+      "list": ["FAQ", "Contact", "Assistance", "Site Map"]
+    },
+    "newsletter": {
+      "title": "Newsletter",
+      "description": "Sign up to receive the latest news and offers from Sogral.",
+      "placeholder": "Your email",
+      "button": "Subscribe"
+    },
+    "quickLinks": {
+      "home": "Home",
+      "routes": "Routes",
+      "services": "Services",
+      "contact": "Contact"
+    },
+    "copyright": "© 2025 Sogral. All rights reserved."
+  },
+  "search": {
+    "placeholder": "Search..."
+  },
+ "connexion":{
+      "title" : "Connexion"
+  },
+  "asd": {
+    "title": "Share, participate, report — your voice matters",
+    "description": "At SOGRAL, we continuously improve service quality thanks to your feedback. Share your opinion, take part in quick surveys, or submit a complaint — every contribution helps us make your journeys safer and smoother.",
+
+    "avis": {
+      "title": "Reviews",
+      "action": "Leave a review"
+    },
+    "sondage": {
+      "title": "Surveys",
+      "action": "Participate in a survey"
+    },
+    "doleance": {
+      "title": "Complaints",
+      "action": "Submit a complaint"
+    }
+  },
+  "mahatati": {
+    "title": "Discover the Mahatati application",
+    "p1": "Mahatati allows you to easily view routes, book tickets, and make secure online payments.",
+    "p2": "Enjoy a simple and fast service to organize your trips with Sogral, directly from your smartphone.",
+    "button": "Access Mahatati",
+    "imageAlt": "Mahatati Application"
+  },
+   "social": {
+    "title": "Our social networks",
+    "facebook": {
+      "name": "Facebook",
+      "description": "Follow us on Facebook to stay updated with our news and daily updates."
+    },
+    "linkedin": {
+      "name": "LinkedIn",
+      "description": "Find our professional publications and community on LinkedIn."
+    },
+    "instagram": {
+      "name": "Instagram",
+      "description": "Discover our photos, stories, and highlights directly on Instagram."
+    },
+    "twitter": {
+      "name": "Twitter",
+      "description": "Follow our quick updates and instant announcements on Twitter."
+    }
+  },
+  "contactCTA": {
+    "left": {
+      "title": {
+        "line1": "Didn’t find",
+        "line2": "an answer to your question?"
+      },
+      "imageAlt": "Contact illustration"
+    },
+    "right": {
+      "title": "Contact us",
+      "text": {
+        "line1": "A question? A problem?",
+        "line2": "Contact us through one of our channels:"
+      },
+      "button": "Contact us"
+    }
+  }
+
+}
